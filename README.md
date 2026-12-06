@@ -5,7 +5,7 @@
 
 | なに | 開くリンク | フォルダ |
 |---|---|---|
-| 🌱 根を張る生き方（生きる意味・目的・生き甲斐・生き様・信念） | https://sameshark2.github.io/ikiru/ | [`ikiru/`](ikiru/) |
+| 🌱 信念（生きる意味・目的・生き甲斐・生き様・信念） | https://sameshark2.github.io/ikiru/ | [`ikiru/`](ikiru/) |
 | 🐰 しほんぬタッピング！（詩歩ちゃん専用ゲーム） | https://sameshark2.github.io/shiho/ | [`shiho/`](shiho/) |
 | ✨ 新時代（スマホのセンサーで絵を描く） | https://sameshark2.github.io/shinjidai/ | [`shinjidai/`](shinjidai/) |
 | 📘 Progate 練習サイト | https://sameshark2.github.io/progate/ | [`progate/`](progate/) |
@@ -14,7 +14,7 @@
 
 ## フォルダの中身
 
-- `ikiru/` … 根を張る生き方
+- `ikiru/` … 信念
   - `index.html` ページ本体（1ファイルだけ）
 - `shiho/` … しほんぬタッピング！
   - `index.html` ゲーム本体
