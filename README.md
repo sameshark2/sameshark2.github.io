@@ -1,14 +1,14 @@
-# sameshark2.github.io
+# my-site
 
 個人的な練習・遊び用のリポジトリです。
 中身は **2つのフォルダ** に分かれていて、それぞれ別のゲーム／サイトです。
 
 | なに | 開くリンク | フォルダ |
 |---|---|---|
-| 🐰 しほんぬタッピング！（詩歩ちゃん専用ゲーム） | https://sameshark2.github.io/shiho/ | [`shiho/`](shiho/) |
-| ✨ 新時代（スマホのセンサーで絵を描く） | https://sameshark2.github.io/shinjidai/ | [`shinjidai/`](shinjidai/) |
+| 🐰 しほんぬタッピング！（詩歩ちゃん専用ゲーム） | https://sameshark2.github.io/my-site/shiho/ | [`shiho/`](shiho/) |
+| ✨ 新時代（スマホのセンサーで絵を描く） | https://sameshark2.github.io/my-site/shinjidai/ | [`shinjidai/`](shinjidai/) |
 
-トップページ https://sameshark2.github.io/ には、上の2つへのリンクが並んでいます。
+トップページ https://sameshark2.github.io/my-site/ には、上の2つへのリンクが並んでいます。
 
 ## フォルダの中身
 
